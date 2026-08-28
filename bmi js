@@ -1,0 +1,16 @@
+function calculateBMI(){
+    let weightInput = prompt("Enter ur weight in Kg");
+    let heightInput = prompt("Enter ur height in cm");
+
+    let weight = parseFloat(weightInput);
+    let heightcm = parseFloat(heightInput);
+
+    let height = heightcm / 100;
+
+    let bmi = weight / (height * height);
+     
+    document.getElementById("result").innerHTML=
+      `your BMI is : ${bmi.toFixed(4)}`
+      ;
+
+}
